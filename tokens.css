@@ -1,0 +1,45 @@
+:root {
+  --ink-950: #10121d;
+  --ink-900: #1c2031;
+  --ink-800: #2b3046;
+  --ink-500: #60667b;
+  --ink-300: #aeb4ca;
+  --ink-100: #eff1f7;
+  --ink-50: #f8f9fd;
+  --white: #ffffff;
+  --iris-600: #5745d8;
+  --iris-300: #b4abff;
+  --mint-700: #00745b;
+  --mint-300: #62e7bd;
+  --lime-400: #c8fb77;
+  --space-s: 8px;
+  --space-m: 12px;
+  --space-l: 20px;
+  --radius-card: 24px;
+  --radius-icon: 16px;
+  --radius-pill: 100px;
+  --background: var(--white);
+  --text: var(--ink-950);
+  --muted: var(--ink-500);
+  --surface: var(--ink-100);
+  --action: var(--iris-600);
+  --onAction: var(--white);
+  --income: var(--mint-700);
+  --panel: var(--ink-900);
+  --chart: var(--lime-400);
+  --onPanel: var(--white);
+  --caption: var(--ink-300);
+}
+[data-theme="dark"] {
+  --background: var(--ink-950);
+  --text: var(--white);
+  --muted: var(--ink-300);
+  --surface: var(--ink-800);
+  --action: var(--iris-300);
+  --onAction: var(--ink-950);
+  --income: var(--mint-300);
+  --panel: var(--ink-900);
+  --chart: var(--lime-400);
+  --onPanel: var(--white);
+  --caption: var(--ink-300);
+}
